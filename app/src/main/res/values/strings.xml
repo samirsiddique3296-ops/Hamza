@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HAMZA Fresh Chicken</string>
+    <string name="tagline_patna">Fresh Cut Daily • Patna Local Delivery</string>
+    <string name="hero_badge">100% HALAL &amp; HYGIENIC</string>
+    <string name="hero_title">Royal Cuts, Delivered Fresh</string>
+    <string name="hero_subtitle">Hand-trimmed daily for Bakarganj, Boring Road &amp; across Patna</string>
+    <string name="coupon_code">HAMZA20</string>
+    <string name="coupon_title">₹20 OFF First Order</string>
+    <string name="coupon_subtitle">Instant ₹20 discount applied on WhatsApp checkout</string>
+    <string name="whatsapp_checkout_cta">Order on WhatsApp</string>
+    <string name="patna_delivery_header">Delivering Fresh in Patna</string>
+</resources>

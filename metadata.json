@@ -1,0 +1,6 @@
+{
+  "name": "HAMZA Fresh Chicken",
+  "description": "Fresh hygienic chicken delivery in Patna (Bakarganj, Boring Road & nearby) featuring Curry Cut, Biryani Cut, Boneless, and Marinated cuts with slot selection, ₹20 first-order coupon, and direct WhatsApp checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
